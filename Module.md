@@ -27,9 +27,9 @@ The only mandatory configuration for the module is selecting a CB list to show t
 Besides the CB fields you can use [id], [user_id], [profile_url] (link to the CB profile) and [site_url].
 Tags in user data are not replaced.
 
-### escape user data
-HTML in user data is shown as text. Only turn off "Escape user data" if you need the HTML of a CB field
-(for example an editor field) and trust the users.
+### user data
+HTML in user data is shown as text. Only a CB editor field keeps its HTML, without scripts and dangerous links.
+Do not put an editor field inside an HTML attribute (like alt="[cb_about]").
 
 ### rule examples;
 A basic set of rules will be created when creating the module.

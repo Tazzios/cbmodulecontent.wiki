@@ -73,7 +73,7 @@ Limit the avatar size
 
 ### templates:
 
-The user data in $userprofile is already escaped, unless you turn off "Escape user data" in the plugin settings.
+The user data in $userprofile is already escaped, do not escape it again. Only a CB editor field contains HTML, without scripts and dangerous links; do not put it inside an HTML attribute.
 
 You can create your own templates and place them in the 'tmpl' folder.
 To use the template you can set a layout=[filename] parameter or set the template as the default in the configuration.
