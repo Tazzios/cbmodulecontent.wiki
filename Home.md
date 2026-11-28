@@ -15,3 +15,8 @@ Download `pkg_cbmodulecontent-<version>.zip` from the releases and install it vi
 
 ## History
 The module started as [hqcblistmodule](https://github.com/magnushasselquist/hqcblistmodule) by Magnus Hasselquist and was continued in [cblistmodule](https://github.com/Tazzios/cblistmodule). Version 5.0.0 brings it together with [cbprofilecontent](https://github.com/Tazzios/cbprofilecontent), with fixes based on [cblistmodule 4.0.0](https://github.com/magnushasselquist/cblistmodule) by Magnus Hasselquist.
+
+The git history of [cblistmodule](https://github.com/Tazzios/cblistmodule) and
+[cbprofilecontent](https://github.com/Tazzios/cbprofilecontent) is kept in this repository.
+
+
