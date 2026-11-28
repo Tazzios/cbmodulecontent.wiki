@@ -4,7 +4,6 @@ One Joomla package for Community Builder with a list module, a content plugin an
 
 - [[Module]]: show the users of a CB list in a module, with your own template
 - [[Content plugin]]: show CB profiles in articles with `{cbprofile ...}`
-- [[Upgrading]]: from the separate module and plugin
 
 [Demo website](https://famrodenburg.net/demo/) · [Download](https://github.com/Tazzios/cbmodulecontent/releases) · [Changelog](https://github.com/Tazzios/cbmodulecontent/blob/main/changelog.md)
 
