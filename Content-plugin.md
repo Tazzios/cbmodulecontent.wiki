@@ -57,8 +57,8 @@ If you want to change the default list order or even randomize
 Show a maximum number of users
 >top=[number]
  
-Use an other layout then the default set in the plugin configuration
->layout=[layoutfilename]
+Use an other layout then the default set in the plugin configuration.
+>layout=[div-avatar|text-avatar|div-default|text-default]
 
 By default the userprofiles are placed in an fullwidth dynamic grid. With float left/right the text will be around the image and with none the userprofile will be shown on the left side with text around it.
 >float=[left|none|right]
