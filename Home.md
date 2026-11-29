@@ -1,6 +1,6 @@
-# CB module & content
+# CB Lists & Profiles
 
-One Joomla package for Community Builder with a list module, a content plugin and the library they share.
+One Joomla package for Community Builder with a list module (shown as "Community Builder list"), a content plugin and the library they share.
 
 - [[Module]]: show the users of a CB list in a module, with your own template
 - [[Content plugin]]: show CB profiles in articles with `{cbprofile ...}`
