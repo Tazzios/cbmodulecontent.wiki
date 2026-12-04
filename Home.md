@@ -1,5 +1,7 @@
 # CB Lists & Profiles
 
+![CB Lists & Profiles](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/cb-lists-profiles-logo.png)
+
 One Joomla package for Community Builder with a list module (shown as "Community Builder list"), a content plugin and the library they share.
 
 - [[Module]]: show the users of a CB list in a module, with your own template

@@ -18,6 +18,12 @@ You can create an editor button with my [Universal-buttons](https://github.com/T
 ### Examples
 [Demo website](https://famrodenburg.net/demo/)
 
+![Profiles by list name](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/content%20example.png)
+
+![Profile in text](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/content%20example1.png)
+
+![Float right](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/content%20example2.png)
+
 Show CB userlist with id5 in the layout div-avatar
 >{cbprofile cblistid=5 layout=div-avatar}
 

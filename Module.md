@@ -9,10 +9,12 @@ You can also find it on joomla: https://extensions.joomla.org/extension/extensio
 ## Examples
 [Demo website](https://famrodenburg.net/demo/)  
 Example of presentation in front-end:  
-![Example](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/example.png)
+![Example](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/module%20example.png)
+
+![Example with text](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/Module-example2.png)
 
 Back-end configuration:
-![Configuration](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/config.png)
+![Configuration](https://raw.githubusercontent.com/Tazzios/cbmodulecontent/main/docs/module%20config.png)
 
 ## Configuration  
 The only mandatory configuration for the module is selecting a CB list to show the users from. all other settings have default options which you can change.
